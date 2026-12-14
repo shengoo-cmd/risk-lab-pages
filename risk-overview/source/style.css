@@ -1,0 +1,29 @@
+.risk-app { min-height:100vh; background:#f5f7fa; }
+.risk-sider { border-right:1px solid #f0f0f0; }
+.risk-brand { height:80px; display:flex; align-items:center; gap:12px; padding:0 24px; color:#1677ff; }
+.risk-brand strong { display:block; font-size:18px; letter-spacing:.4px; }
+.risk-brand small { display:block; color:#8c8c8c; font-size:11px; margin-top:2px; }
+.risk-brand-mark { font-size:26px; }
+.risk-header { background:#fff; height:64px; line-height:normal; padding:0 28px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #f0f0f0; }
+.risk-content { padding:24px; min-width:0; }
+.risk-title { display:flex; align-items:center; justify-content:space-between; gap:16px; margin-bottom:20px; }
+.risk-title h3.ant-typography { margin:0 0 3px; }
+.risk-section { margin-bottom:16px; }
+.risk-filters { margin-bottom:20px; }
+.risk-report-head { display:flex; justify-content:space-between; margin-bottom:16px; }
+.risk-report-result-actions { margin-top:16px; }
+.risk-result { margin-top:24px; min-height:150px; }
+.risk-chart { margin:20px 0 8px; padding:12px 0 0; background:repeating-linear-gradient(to bottom,#f0f0f0 0,#f0f0f0 1px,transparent 1px,transparent 40px); }
+.risk-chart svg { width:100%; height:150px; }
+.risk-chart-labels { display:flex; justify-content:space-between; color:#8c8c8c; font-size:12px; }
+.risk-component-group { margin-top:24px; }
+@media(max-width:900px) { .risk-content { padding:16px; } .risk-sider { display:none; } }
+
+.risk-toolbar { display:flex; justify-content:space-between; align-items:center; gap:16px; margin-bottom:24px; flex-wrap:wrap; }
+.risk-title { justify-content:flex-end; }
+
+.risk-trend { margin-bottom:20px; }
+.risk-trend-row { display:flex; align-items:center; gap:12px; margin-top:10px; font-size:12px; }
+.risk-trend-row > span { width:230px; flex-shrink:0; color:#595959; }
+.risk-trend-bars { flex:1; min-width:0; }
+.risk-trend-bars > div { height:8px; border-radius:4px; margin:3px 0; }

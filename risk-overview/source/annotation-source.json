@@ -1,0 +1,503 @@
+{
+  "documentVersion": 1,
+  "format": "axhub-annotation-source",
+  "data": {
+    "version": 2,
+    "prototypeName": "risk-overview",
+    "pageId": "overview",
+    "nodes": [
+      {
+        "id": "overview-purpose",
+        "index": 1,
+        "title": "概览首页",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明概览首页的需求范围和状态边界。",
+        "annotationText": "【内容】首页承载使用指引、运行监测、运行查看、项目快捷入口、任务管理和消息通知。模拟数据用于原型演示，不代表生产服务。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "report-intake",
+        "index": 2,
+        "title": "业务进件统计",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-report-head"
+          ]
+        },
+        "aiPrompt": "说明业务进件统计的需求范围和状态边界。",
+        "annotationText": "【业务口径待确认】默认报表。展示维度、时间区间及部门/项目等筛选后查询；生成报表应与当前查询结果一致。小时粒度的 3 小时间隔来自需求原文，业务口径仍待确认。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "report-rules",
+        "index": 3,
+        "title": "规则命中统计",
+        "pageId": "monitor-rules",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明规则命中统计的需求范围和状态边界。",
+        "annotationText": "【业务口径待确认】按 PRD-01 展示规则命中指标并提供关联验证报告入口。原文对统计对象的描述存在歧义，具体统计口径待产品确认。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "report-duration",
+        "index": 4,
+        "title": "业务耗时统计",
+        "pageId": "monitor-duration",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明业务耗时统计的需求范围和状态边界。",
+        "annotationText": "【业务口径待确认】展示申请单笔数、平均耗时、最大耗时及原文异常指标。超过 10 秒相关指标定义尚未确认，页面数值仅作模拟示例。",
+        "hasMarkdown": false,
+        "color": "#D97706",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "runtime-records",
+        "index": 5,
+        "title": "运行查看",
+        "pageId": "runtime-records",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明运行查看的需求范围和状态边界。",
+        "annotationText": "【模拟状态】运行记录及策略包、组件、决策流程详情均使用模拟数据；不可据此判断真实生产状态或权限。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "validation-tasks",
+        "index": 6,
+        "title": "关联验证任务与报告",
+        "pageId": "validation-tasks",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明关联验证任务与报告的需求范围和状态边界。",
+        "annotationText": "【待产品确认】目标页面按 PRD-02 范围提供任务/报告示例。报告字段及任务配置中的未定义细节以 PRD 开放问题为准。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "project-space",
+        "index": 7,
+        "title": "项目管理列表",
+        "pageId": "project-list",
+        "locator": {
+          "selectors": [
+            ".risk-project-list"
+          ]
+        },
+        "aiPrompt": "说明项目管理与空间的需求范围和状态边界。",
+        "annotationText": "【模拟状态】项目列表、创建入口和项目空间入口属于本轮闭环。当前项目数据及编辑行为仅为前端演示；权限、字段唯一性和岗位映射仍有待确认。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "task-center",
+        "index": 8,
+        "title": "任务中心与流程",
+        "pageId": "task-todo",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明任务中心与流程的需求范围和状态边界。",
+        "annotationText": "【模拟状态】待办、已办、我的任务及只读流程管理按 PRD-04 展示。审批动作是模拟状态变更，不会提交真实审批。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "notifications",
+        "index": 9,
+        "title": "消息通知",
+        "pageId": "notifications",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明消息通知的需求范围和状态边界。",
+        "annotationText": "【待产品确认】通知列表、未读计数、已读和删除操作为本地模拟。通知类型、标题规则等未决口径请参见 PRD-04。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "variable-market",
+        "index": 10,
+        "title": "变量超市列表",
+        "pageId": "variable-list",
+        "locator": {
+          "selectors": [
+            ".risk-variable-list"
+          ]
+        },
+        "aiPrompt": "说明变量超市的需求范围和状态边界。",
+        "annotationText": "【待产品确认】当前列表、查询、详情与血缘入口使用虚构样例。变量声明字段及查询匹配细节未由需求明确；本页展示不能视为已确认字段定义。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "variable-lineage",
+        "index": 11,
+        "title": "变量血缘",
+        "pageId": "variable-lineage",
+        "locator": {
+          "selectors": [
+            ".risk-content"
+          ]
+        },
+        "aiPrompt": "说明变量血缘的需求范围和状态边界。",
+        "annotationText": "【模拟状态】血缘关系和全局范围为模拟展示，不代表真实授权或生产链路。筛选、路径层级及导出字段依据 PRD-05。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150081937,
+        "updatedAt": 1797150081937
+      },
+      {
+        "id": "overview-guide",
+        "index": 12,
+        "title": "使用指引",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-section"
+          ]
+        },
+        "aiPrompt": "说明概览中的使用指引范围、主要操作及状态边界。",
+        "annotationText": "数据准备、策略配置、策略验证、策略发布和策略监测构成概览指引。只对需求明确的目标提供跳转。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150390920,
+        "updatedAt": 1797150390920
+      },
+      {
+        "id": "overview-monitor",
+        "index": 13,
+        "title": "运行监测",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-overview-monitor"
+          ]
+        },
+        "aiPrompt": "说明概览中的运行监测范围、主要操作及状态边界。",
+        "annotationText": "包含三类运行报表、筛选查询、默认配置、关联验证报告入口与导出。指标均为模拟数据；未决统计口径见标注文档。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150390920,
+        "updatedAt": 1797150390920
+      },
+      {
+        "id": "overview-runtime",
+        "index": 14,
+        "title": "运行查看",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-overview-runtime"
+          ]
+        },
+        "aiPrompt": "说明概览中的运行查看范围、主要操作及状态边界。",
+        "annotationText": "概览提供运行记录摘要入口；查看全部进入运行查看页面。记录和状态为模拟数据。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150390920,
+        "updatedAt": 1797150390920
+      },
+      {
+        "id": "overview-projects",
+        "index": 15,
+        "title": "项目快捷入口",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-overview-projects"
+          ]
+        },
+        "aiPrompt": "说明概览中的项目快捷入口范围、主要操作及状态边界。",
+        "annotationText": "仅展示当前演示项目快捷入口；设置和项目空间内的维护行为只修改前端模拟状态。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150390920,
+        "updatedAt": 1797150390920
+      },
+      {
+        "id": "overview-tasks",
+        "index": 16,
+        "title": "任务管理",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-overview-tasks"
+          ]
+        },
+        "aiPrompt": "说明概览中的任务管理范围、主要操作及状态边界。",
+        "annotationText": "展示模拟待办摘要并提供任务中心入口；“前往处理”行为及审批结果以当前原型实现为准，不代表真实审批。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150390920,
+        "updatedAt": 1797150390920
+      },
+      {
+        "id": "overview-notifications",
+        "index": 17,
+        "title": "消息通知",
+        "pageId": "overview",
+        "locator": {
+          "selectors": [
+            ".risk-header"
+          ]
+        },
+        "aiPrompt": "说明概览中的消息通知范围、主要操作及状态边界。",
+        "annotationText": "顶部铃铛打开模拟通知列表；未读数由本地通知状态计算，不代表服务端通知。",
+        "hasMarkdown": false,
+        "color": "#059669",
+        "images": [],
+        "createdAt": 1797150390920,
+        "updatedAt": 1797150390920
+      }
+    ],
+    "updatedAt": 1797150390920
+  },
+  "markdownMap": {},
+  "assetMap": {},
+  "directory": {
+    "nodes": [
+      {
+        "type": "folder",
+        "id": "directory-pages",
+        "title": "页面",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "type": "route",
+            "id": "route-overview",
+            "title": "概览",
+            "route": "overview"
+          },
+          {
+            "type": "route",
+            "id": "route-monitor-intake",
+            "title": "业务进件统计",
+            "route": "monitor-intake"
+          },
+          {
+            "type": "route",
+            "id": "route-monitor-rules",
+            "title": "规则命中统计",
+            "route": "monitor-rules"
+          },
+          {
+            "type": "route",
+            "id": "route-monitor-duration",
+            "title": "业务耗时统计",
+            "route": "monitor-duration"
+          },
+          {
+            "type": "route",
+            "id": "route-runtime-records",
+            "title": "运行查看",
+            "route": "runtime-records"
+          },
+          {
+            "type": "route",
+            "id": "route-validation-tasks",
+            "title": "关联验证任务",
+            "route": "validation-tasks"
+          },
+          {
+            "type": "route",
+            "id": "route-project-list",
+            "title": "项目管理",
+            "route": "project-list"
+          },
+          {
+            "type": "route",
+            "id": "route-project-space",
+            "title": "项目空间",
+            "route": "project-space"
+          },
+          {
+            "type": "route",
+            "id": "route-project-members",
+            "title": "项目成员",
+            "route": "project-members"
+          },
+          {
+            "type": "route",
+            "id": "route-project-packages",
+            "title": "项目策略包",
+            "route": "project-packages"
+          },
+          {
+            "type": "route",
+            "id": "route-task-todo",
+            "title": "待办任务",
+            "route": "task-todo"
+          },
+          {
+            "type": "route",
+            "id": "route-task-done",
+            "title": "已办任务",
+            "route": "task-done"
+          },
+          {
+            "type": "route",
+            "id": "route-task-mine",
+            "title": "我的任务",
+            "route": "task-mine"
+          },
+          {
+            "type": "route",
+            "id": "route-task-process",
+            "title": "流程管理",
+            "route": "task-process"
+          },
+          {
+            "type": "route",
+            "id": "route-notifications",
+            "title": "消息通知",
+            "route": "notifications"
+          },
+          {
+            "type": "route",
+            "id": "route-variable-list",
+            "title": "变量超市",
+            "route": "variable-list"
+          },
+          {
+            "type": "route",
+            "id": "route-variable-lineage",
+            "title": "变量血缘",
+            "route": "variable-lineage"
+          }
+        ]
+      },
+      {
+        "type": "folder",
+        "id": "directory-resources",
+        "title": "需求与规格资料",
+        "defaultExpanded": false,
+        "children": [
+          {
+            "type": "link",
+            "id": "link-main-spec",
+            "title": "主规格草案",
+            "href": "/resources?doc=src%2Fprototypes%2Frisk-overview%2F.spec%2Fspec.md",
+            "target": "self"
+          }
+        ]
+      }
+    ]
+  },
+  "documents": {
+    "nodes": [
+      {
+        "type": "folder",
+        "id": "documents-annotation",
+        "title": "标注文档",
+        "defaultExpanded": true,
+        "children": [
+          {
+            "type": "markdown",
+            "id": "doc-annotation-guide",
+            "title": "需求标注说明与待确认项",
+            "readerMode": "split",
+            "markdownPath": "docs/annotation-guide.md"
+          },
+          {
+            "type": "markdown",
+            "id": "doc-prd-01",
+            "title": "PRD 01｜概览与运行监测",
+            "readerMode": "split",
+            "markdownPath": "docs/prd-01-overview.md"
+          },
+          {
+            "type": "markdown",
+            "id": "doc-prd-02",
+            "title": "PRD 02｜运行查看与验证报告",
+            "readerMode": "split",
+            "markdownPath": "docs/prd-02-runtime-viewing.md"
+          },
+          {
+            "type": "markdown",
+            "id": "doc-prd-03",
+            "title": "PRD 03｜项目管理与项目空间",
+            "readerMode": "split",
+            "markdownPath": "docs/prd-03-project-space.md"
+          },
+          {
+            "type": "markdown",
+            "id": "doc-prd-04",
+            "title": "PRD 04｜任务中心与消息通知",
+            "readerMode": "split",
+            "markdownPath": "docs/prd-04-tasks-notifications.md"
+          },
+          {
+            "type": "markdown",
+            "id": "doc-prd-05",
+            "title": "PRD 05｜变量超市",
+            "readerMode": "split",
+            "markdownPath": "docs/prd-05-variable-market.md"
+          }
+        ]
+      }
+    ]
+  }
+}

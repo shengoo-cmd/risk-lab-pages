@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "format": "axhub-published-source",
+  "sourceRoot": "source",
+  "entry": "index.tsx",
+  "files": [
+    {
+      "path": ".DS_Store",
+      "kind": "source"
+    },
+    {
+      "path": "annotation-source.json",
+      "kind": "source"
+    },
+    {
+      "path": "docs/annotation-guide.md",
+      "kind": "source"
+    },
+    {
+      "path": "docs/prd-01-overview.md",
+      "kind": "source"
+    },
+    {
+      "path": "docs/prd-02-runtime-viewing.md",
+      "kind": "source"
+    },
+    {
+      "path": "docs/prd-03-project-space.md",
+      "kind": "source"
+    },
+    {
+      "path": "docs/prd-04-tasks-notifications.md",
+      "kind": "source"
+    },
+    {
+      "path": "docs/prd-05-variable-market.md",
+      "kind": "source"
+    },
+    {
+      "path": "index.tsx",
+      "kind": "entry"
+    },
+    {
+      "path": "report-export.ts",
+      "kind": "source"
+    },
+    {
+      "path": "style.css",
+      "kind": "source"
+    }
+  ]
+}
