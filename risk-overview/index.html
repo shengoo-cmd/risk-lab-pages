@@ -46,8 +46,7 @@
 
   <div id="root"></div>
 
-  <script>window.__AXHUB_ANNOTATION_SOURCE_REFERENCE__={root:"source",manifest:"source/manifest.json"};</script>
-
+  
   <script src="./assets/react.production.min.js"></script>
   <script src="./assets/react-dom.production.min.js"></script>
   <script src="./assets/export-html-bootstrap.js"></script>
@@ -91,7 +90,7 @@
         window.ReactDOM = bootstrap.ReactDOM;
 
         await loadEntryScript('./index.js');
-        window.__AXHUB_ANNOTATION_SOURCE_REFERENCE__={root:"source",manifest:"source/manifest.json"};
+        
 
         var Component = window.UserComponent && (window.UserComponent.Component || window.UserComponent.default || window.UserComponent);
         if (!Component) {
