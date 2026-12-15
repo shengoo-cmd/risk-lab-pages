@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><title>最新预览</title><body>正在加载…<script>
+(async()=>{const j=await(await fetch('pointer.json?t='+Date.now(),{cache:'no-store'})).json()
+for(const id of [j.current,j.previous]){if(!/^[0-9a-f-]{36}$/.test(id))continue
+const p='../versions/'+id+'/'
+try{if((await(await fetch(p+'version.json')).json()).id===id&&(await fetch(p+'site/')).ok){location.replace(p+'site/'+location.search+location.hash);return}}catch{}}
+throw Error()})().catch(()=>document.body.textContent='预览暂不可用，请稍后刷新')</script>
